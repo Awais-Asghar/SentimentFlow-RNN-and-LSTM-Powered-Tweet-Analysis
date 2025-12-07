@@ -12,6 +12,10 @@ People share opinions on Twitter every second. Companies, governments, and resea
 * 
 Both models classify tweets as **positive** or **negative**, allowing easy comparison of their performance.
 
+<img width="1876" height="1013" alt="Image" src="https://github.com/user-attachments/assets/1d6e9df9-a486-481b-acc3-33e056d4cf83" />
+
+<img width="1881" height="1023" alt="Image" src="https://github.com/user-attachments/assets/cd282b74-d23b-484c-87fc-baa273f18337" />
+
 ---
 
 ## Table of Contents
@@ -80,6 +84,8 @@ Components:
 Strengths: easy to train, fewer parameters
 Weaknesses: struggles with long term dependencies
 
+<img width="1878" height="1007" alt="Image" src="https://github.com/user-attachments/assets/81382c0c-7807-4ba2-bf75-27ae592c5903" />
+
 ---
 
 ### 2. LSTM Model
@@ -95,6 +101,10 @@ Components:
 
 Strengths: handles long text patterns better, avoids vanishing gradients
 Weaknesses: higher computation cost
+
+<img width="1875" height="1016" alt="Image" src="https://github.com/user-attachments/assets/04a58d4c-e91a-4f88-9e7e-ed08bb0aecfd" />
+
+<img width="1871" height="1007" alt="Image" src="https://github.com/user-attachments/assets/be0bc5d4-1e2b-481a-a55b-e1c465b42185" />
 
 ---
 
@@ -115,6 +125,9 @@ Weaknesses: higher computation cost
 * Val Accuracy: **83.29 percent**
 * Val F1 Score: **0.8325**
 * Final Loss: **0.3211**
+
+<img width="1873" height="998" alt="Image" src="https://github.com/user-attachments/assets/5affb3a1-6bf5-4f0c-aafc-1059011096e9" />
+
 
 ### RNN Model
 
@@ -148,6 +161,12 @@ It learns long term dependencies in tweets more effectively and shows stronger g
 
 LSTM shows fewer misclassifications and more consistent predictions.
 
+<img width="1873" height="1004" alt="Image" src="https://github.com/user-attachments/assets/0e02331b-6cfa-42b1-896d-10db4d79c05f" />
+
+<img width="1871" height="1007" alt="Image" src="https://github.com/user-attachments/assets/33d0beef-a59f-4084-b955-f6dbe78b30b6" />
+
+<img width="1871" height="1013" alt="Image" src="https://github.com/user-attachments/assets/292669f2-cc5b-49d2-8a73-5c45c7720010" />
+
 ---
 
 
@@ -158,6 +177,8 @@ LSTM shows fewer misclassifications and more consistent predictions.
 * Add attention mechanism
 * Extend project to 3 class sentiment (positive, negative, neutral)
 * Use transformer models such as BERT for modern NLP performance
+
+<img width="1875" height="1016" alt="Image" src="https://github.com/user-attachments/assets/270c3e73-76df-4ee4-9c24-6c53319f9e88" />
 
 ---
 
