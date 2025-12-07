@@ -1,0 +1,2 @@
+# SentimentFlow-RNN-and-LSTM-Powered-Tweet-Analysis
+People share opinions on Twitter every second. Companies, governments, and researchers want to know what people feel about products, events, or topics in real time. Reading tweets manually is impossible at scale.  SentimentFlow is a deep learning based sentiment analysis project for tweets. It trains two models like a basic RNN and an LSTM network.
